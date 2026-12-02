@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mcbuildsdev — Animated, High-Converting Landing Pages for SaaS &amp; AI Startups</title>
+  <meta name="description" content="mcbuildsdev builds animated, conversion-focused SaaS & AI landing pages with Three.js & clean Tailwind/Next.js code in 48–72 hours." />
+  <link rel="icon" type="image/png" href="./assets/mcbuilds-tile-light-1024.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body class="bg-light-grid antialiased selection:bg-blue-600/15 selection:text-[#0b1630]">
+
+  <!-- Subtle Page-Wide Ambient Three.js Canvas -->
+  <canvas id="ambient-3d-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Light Navbar -->
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-3.5">
+      <a href="#" class="flex items-center gap-3">
+        <img src="./assets/mcbuilds-tile-light-1024.png" alt="mcbuildsdev logo" class="h-9 w-9 rounded-xl shadow-sm" />
+        <span class="text-lg font-extrabold tracking-tight text-[#0b1630]">mcbuilds<span class="text-[#1d6ff2]">dev</span></span>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex">
+        <a href="#work" class="transition hover:text-[#0b1630]">Case Studies</a>
+        <a href="#about" class="transition hover:text-[#0b1630]">About &amp; Stack</a>
+        <a href="#process" class="transition hover:text-[#0b1630]">48h Process</a>
+        <a href="#pricing" class="transition hover:text-[#0b1630]">Pricing</a>
+        <a href="#faq" class="transition hover:text-[#0b1630]">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://x.com/mcbuildsdev" target="_blank" rel="noopener noreferrer" aria-label="mcbuildsdev on X" class="hidden rounded-lg border border-slate-200 bg-white p-2 text-slate-600 transition hover:border-blue-300 hover:text-[#0b1630] sm:inline-flex">
+          <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/mcbuildsdev/" target="_blank" rel="noopener noreferrer" aria-label="mcbuildsdev on Instagram" class="hidden rounded-lg border border-slate-200 bg-white p-2 text-slate-600 transition hover:border-blue-300 hover:text-[#0b1630] sm:inline-flex">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#contact" class="rounded-xl bg-[#0b1630] px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition hover:bg-[#1d6ff2]">
+          Book 48h Slot
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- Split Hero with Interactive Three.js Glass & Chrome Sculpture -->
+    <section class="mx-auto max-w-6xl px-6 pt-14 pb-20 md:pt-20 md:pb-28">
+      <div class="grid items-center gap-12 lg:grid-cols-12">
+        <!-- Left Copy -->
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50/90 px-3.5 py-1.5 text-xs font-semibold text-[#1d6ff2]">
+            <span class="h-2 w-2 animate-pulse rounded-full bg-emerald-500"></span>
+            2 Launch Slots Open · 48–72h Turnaround
+          </div>
+
+          <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-[#0b1630] sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
+            Animated, High-Converting Landing Pages for
+            <span class="text-gradient-blue">SaaS &amp; AI Startups.</span>
+          </h1>
+
+          <p class="mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            I help solo founders and fast-moving teams turn confusing MVP homepages into interactive, Product-Hunt-ready launch sites — blending sharp positioning, Apple-grade polish, and custom Three.js motion for a flat <strong class="font-bold text-[#0b1630]">$250</strong>.
+          </p>
+
+          <div class="mt-8 flex flex-col gap-3.5 sm:flex-row">
+            <a href="#contact" class="rounded-xl bg-[#1d6ff2] px-7 py-3.5 text-center text-sm font-semibold text-white shadow-lg shadow-blue-600/25 transition hover:bg-[#0b1630]">
+              Claim Your $250 Launch Build →
+            </a>
+            <a href="#work" class="rounded-xl border border-slate-300 bg-white px-7 py-3.5 text-center text-sm font-semibold text-[#0b1630] transition hover:border-slate-400 hover:bg-slate-50">
+              Explore Case Studies
+            </a>
+          </div>
+
+          <!-- Key Metrics Strip -->
+          <div class="mt-10 grid grid-cols-3 gap-6 border-t border-slate-200 pt-7">
+            <div>
+              <p class="font-mono-code text-2xl font-bold text-[#0b1630]">48–72h</p>
+              <p class="mt-1 text-xs text-slate-500">Delivery Speed</p>
+            </div>
+            <div>
+              <p class="font-mono-code text-2xl font-bold text-[#1d6ff2]">98+</p>
+              <p class="mt-1 text-xs text-slate-500">Lighthouse Score</p>
+            </div>
+            <div>
+              <p class="font-mono-code text-2xl font-bold text-[#0b1630]">60fps</p>
+              <p class="mt-1 text-xs text-slate-500">Three.js WebGL</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive 3D Stage -->
+        <div class="lg:col-span-6">
+          <div class="stage-3d-frame relative flex h-[410px] w-full items-center justify-center overflow-hidden rounded-3xl sm:h-[470px]">
+            <canvas id="hero-3d-canvas" class="h-full w-full cursor-grab active:cursor-grabbing"></canvas>
+
+            <div class="pointer-events-none absolute top-4 left-4 rounded-full border border-slate-200/80 bg-white/85 px-3 py-1 text-[11px] font-medium text-slate-600 backdrop-blur">
+              Real-Time Three.js · Studio Glass &amp; Chrome
+            </div>
+            <div class="pointer-events-none absolute bottom-4 right-4 rounded-full border border-slate-200/80 bg-white/85 px-3 py-1 font-mono-code text-[11px] text-slate-500 backdrop-blur">
+              Move or drag to orbit ↻
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Case Studies Section -->
+    <section id="work" class="border-y border-slate-200/80 bg-white/75 py-24 backdrop-blur-sm">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#1d6ff2]">Detailed Case Studies</p>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-[#0b1630] sm:text-4xl">Designed for 5-Second Clarity &amp; Signups</h2>
+          </div>
+          <p class="max-w-md text-sm text-slate-600">
+            Every build tackles three pillars: clear above-the-fold positioning, responsive UI polish, and purposeful motion.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-2">
+          <!-- Case Study 1: PulseAI -->
+          <article class="studio-card tilt-card rounded-3xl p-7">
+            <div class="relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-br from-[#070913] via-[#0f172a] to-[#1e1b4b] p-6 text-white">
+              <div class="flex items-center justify-between border-b border-white/10 pb-3">
+                <span class="font-mono-code text-xs text-cyan-300">CASE STUDY 01 · AI SAAS</span>
+                <span class="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] text-slate-200">Three.js + Tailwind</span>
+              </div>
+              <h3 class="mt-5 text-2xl font-bold">PulseAI — Support Intelligence</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">Dark launch &amp; waitlist experience featuring a live 3D particle wave, Bento capabilities grid, and monthly/annual pricing switcher.</p>
+            </div>
+
+            <!-- Problem / Solution / Outcome Breakdown -->
+            <div class="mt-6 space-y-3 text-sm">
+              <div class="rounded-xl bg-slate-50 p-3.5">
+                <span class="font-mono-code text-[11px] font-semibold uppercase text-rose-600">The Problem</span>
+                <p class="mt-1 text-slate-700">Generic AI buzzwords ("leveraging LLM synergy") caused visitors to bounce before understanding who the tool helps.</p>
+              </div>
+              <div class="rounded-xl bg-blue-50/70 p-3.5">
+                <span class="font-mono-code text-[11px] font-semibold uppercase text-[#1d6ff2]">UX &amp; Copy Solution</span>
+                <p class="mt-1 text-slate-700">Rewrote hero around measurable ARR impact, added a live digest mockup, Bento feature hierarchy, and frictionless email capture.</p>
+              </div>
+              <div class="rounded-xl bg-emerald-50/70 p-3.5">
+                <span class="font-mono-code text-[11px] font-semibold uppercase text-emerald-700">Target Outcome</span>
+                <p class="mt-1 text-slate-700">5-second value comprehension, 60fps Three.js neural wave, and 98+ desktop/mobile Lighthouse performance.</p>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center justify-between border-t border-slate-200/80 pt-5">
+              <span class="font-mono-code text-xs text-slate-500">HTML · Tailwind · Three.js</span>
+              <a href="https://minhchienhg05dev.github.io/pulseai-saas-demo/" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-[#0b1630] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#1d6ff2]">
+                Open Live Build ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Case Study 2: FlowDesk -->
+          <article class="studio-card tilt-card rounded-3xl p-7">
+            <div class="relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-blue-50 p-6 text-[#0b1630]">
+              <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                <span class="font-mono-code text-xs text-[#1d6ff2]">CASE STUDY 02 · B2B PORTAL</span>
+                <span class="rounded-full bg-blue-100 px-2.5 py-0.5 text-[11px] font-medium text-[#1d6ff2]">Minimal Light UI</span>
+              </div>
+              <h3 class="mt-5 text-2xl font-bold">FlowDesk — Client Portal SaaS</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">Stripe-inspired light layout featuring interactive 3-tab product walkthroughs, Old Way vs. New Way comparison, and high-trust CTA.</p>
+            </div>
+
+            <!-- Problem / Solution / Outcome Breakdown -->
+            <div class="mt-6 space-y-3 text-sm">
+              <div class="rounded-xl bg-slate-50 p-3.5">
+                <span class="font-mono-code text-[11px] font-semibold uppercase text-rose-600">The Problem</span>
+                <p class="mt-1 text-slate-700">B2B agency buyers couldn't visualize how onboarding, approvals, and billing fit together in one link.</p>
+              </div>
+              <div class="rounded-xl bg-blue-50/70 p-3.5">
+                <span class="font-mono-code text-[11px] font-semibold uppercase text-[#1d6ff2]">UX &amp; Copy Solution</span>
+                <p class="mt-1 text-slate-700">Built an interactive 3-step product switcher right below the fold plus a clean Old Way vs. FlowDesk contrast card.</p>
+              </div>
+              <div class="rounded-xl bg-emerald-50/70 p-3.5">
+                <span class="font-mono-code text-[11px] font-semibold uppercase text-emerald-700">Target Outcome</span>
+                <p class="mt-1 text-slate-700">Immediate visual trust for B2B buyers and zero-clutter conversion funnel ready for trial signups.</p>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center justify-between border-t border-slate-200/80 pt-5">
+              <span class="font-mono-code text-xs text-slate-500">HTML · Tailwind · Interactive Tabs</span>
+              <a href="https://minhchienhg05dev.github.io/flowdesk-b2b-demo/" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-[#0b1630] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#1d6ff2]">
+                Open Live Build ↗
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Before / After Interactive Proof -->
+        <div id="before-after" class="studio-card mt-12 rounded-3xl p-8 md:p-10">
+          <div class="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+            <div>
+              <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#1d6ff2]">Live Copy &amp; UI Makeover</p>
+              <h3 class="mt-1 text-2xl font-bold text-[#0b1630]">See the Difference in 1 Click</h3>
+            </div>
+            <div class="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1">
+              <button data-preview-tab="before" class="rounded-lg px-4 py-2 text-xs font-semibold text-slate-600 transition hover:text-slate-900">
+                Before (Typical MVP)
+              </button>
+              <button data-preview-tab="after" class="rounded-lg bg-[#0b1630] px-4 py-2 text-xs font-semibold text-white shadow-sm transition">
+                After (mcbuildsdev)
+              </button>
+            </div>
+          </div>
+
+          <div data-preview-panel="before" class="mt-6 hidden rounded-2xl border border-rose-200 bg-rose-50/40 p-7">
+            <span class="font-mono-code text-xs font-semibold text-rose-600">ISSUE: Vague developer copy, weak CTA hierarchy</span>
+            <h4 class="mt-3 text-xl font-semibold text-slate-700">Next-Gen AI Workflow Automation Platform</h4>
+            <p class="mt-2 max-w-xl text-sm text-slate-500">We use cutting-edge machine learning models to optimize your business pipelines and leverage synergy across enterprise teams.</p>
+            <div class="mt-4 flex gap-3">
+              <span class="rounded bg-slate-300 px-4 py-2 text-xs font-medium text-slate-700">Learn More</span>
+              <span class="rounded border border-slate-300 px-4 py-2 text-xs text-slate-500">Docs</span>
+            </div>
+          </div>
+
+          <div data-preview-panel="after" class="mt-6 rounded-2xl border border-blue-200 bg-gradient-to-br from-white to-blue-50/60 p-7">
+            <span class="font-mono-code text-xs font-semibold text-emerald-700">FIXED: Specific buyer, concrete outcome, clear next step</span>
+            <h4 class="mt-3 text-2xl font-extrabold text-[#0b1630]">Turn 1,000+ Support Tickets Into Your Product Roadmap in 60 Seconds</h4>
+            <p class="mt-2 max-w-2xl text-sm text-slate-600">Connect Intercom or Zendesk in one click. Group feature requests by ARR impact, catch churn signals early, and send a weekly digest straight to Slack.</p>
+            <div class="mt-5 flex flex-wrap items-center gap-4">
+              <span class="rounded-xl bg-[#1d6ff2] px-5 py-2.5 text-xs font-semibold text-white shadow-md shadow-blue-600/20">Start Free 14-Day Trial →</span>
+              <span class="text-xs text-slate-500">No credit card required · 2-min setup</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Tech Stack Section -->
+    <section id="about" class="mx-auto max-w-6xl px-6 py-24">
+      <div class="grid items-center gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <div class="studio-card rounded-3xl p-8">
+            <div class="flex items-center gap-5">
+              <img src="./assets/mcbuilds-logo-light-1080.png" alt="mcbuildsdev studio emblem" class="h-20 w-20 rounded-2xl border border-slate-200 bg-white object-contain p-2 shadow-sm" />
+              <div>
+                <span class="font-mono-code text-xs font-semibold text-[#1d6ff2]">FOUNDER &amp; BUILDER</span>
+                <h2 class="text-2xl font-extrabold text-[#0b1630]">mcbuildsdev</h2>
+                <p class="text-xs text-slate-500">SaaS &amp; AI Landing Page Specialist</p>
+              </div>
+            </div>
+            <p class="mt-6 text-sm leading-relaxed text-slate-600">
+              Traditional agencies charge $3,000+ and drag a single landing page out for 4 weeks of meetings. At <strong class="text-[#0b1630]">mcbuildsdev</strong>, I work async-first directly with founders — combining conversion copywriting, clean front-end engineering, and lightweight Three.js motion so you can launch in <strong class="text-[#0b1630]">48–72 hours</strong>.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-2.5">
+              <a href="https://x.com/mcbuildsdev" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-[#0b1630] transition hover:border-blue-400">
+                X (@mcbuildsdev) ↗
+              </a>
+              <a href="https://www.instagram.com/mcbuildsdev/" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-[#0b1630] transition hover:border-blue-400">
+                Instagram ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#1d6ff2]">Tech Stack &amp; Craft</p>
+          <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-[#0b1630]">Why Pages Ship in 48–72 Hours Without Sacrificing Quality</h2>
+
+          <div class="mt-8 grid gap-4 sm:grid-cols-2">
+            <div class="studio-card rounded-2xl p-5">
+              <p class="font-mono-code text-xs font-semibold text-[#1d6ff2]">01 / FRONTEND</p>
+              <h3 class="mt-1.5 font-bold text-[#0b1630]">HTML5, Tailwind CSS &amp; Next.js</h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Clean, semantic, responsive code you own 100% — zero bloated page builders or monthly lock-in.</p>
+            </div>
+            <div class="studio-card rounded-2xl p-5">
+              <p class="font-mono-code text-xs font-semibold text-[#1d6ff2]">02 / INTERACTIVE 3D</p>
+              <h3 class="mt-1.5 font-bold text-[#0b1630]">Three.js &amp; WebGL Motion</h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Custom glass/metal 3D scenes tuned to 60fps with graceful mobile fallbacks so your product looks unforgettable.</p>
+            </div>
+            <div class="studio-card rounded-2xl p-5">
+              <p class="font-mono-code text-xs font-semibold text-[#1d6ff2]">03 / CONVERSION</p>
+              <h3 class="mt-1.5 font-bold text-[#0b1630]">Hero Positioning &amp; Copy</h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Every headline, subhead, and CTA is tightened so first-time visitors grasp your value in under 5 seconds.</p>
+            </div>
+            <div class="studio-card rounded-2xl p-5">
+              <p class="font-mono-code text-xs font-semibold text-[#1d6ff2]">04 / DEPLOYMENT</p>
+              <h3 class="mt-1.5 font-bold text-[#0b1630]">Vercel, GitHub Pages &amp; Forms</h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Deployed live on your custom domain with waitlist capture, OG tags, and analytics ready out of the box.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Process Timeline (Day 1 -> Day 3) -->
+    <section id="process" class="border-y border-slate-200/80 bg-white/80 py-24 backdrop-blur-sm">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center">
+          <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#1d6ff2]">Zero Meetings · Async Workflow</p>
+          <h2 class="mt-2 text-3xl font-extrabold text-[#0b1630] sm:text-4xl">From Brief to Live URL in 4 Clear Steps</h2>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-4">
+          <div class="studio-card rounded-2xl p-6">
+            <span class="inline-flex rounded-lg bg-blue-50 px-2.5 py-1 font-mono-code text-xs font-bold text-[#1d6ff2]">STEP 01 · HOUR 0–4</span>
+            <h3 class="mt-4 text-lg font-bold text-[#0b1630]">Brief &amp; 50% Deposit</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">Share your MVP link, target user, and vibe references. Lock your slot with a 50% kickoff deposit.</p>
+          </div>
+
+          <div class="studio-card rounded-2xl p-6">
+            <span class="inline-flex rounded-lg bg-blue-50 px-2.5 py-1 font-mono-code text-xs font-bold text-[#1d6ff2]">STEP 02 · DAY 1</span>
+            <h3 class="mt-4 text-lg font-bold text-[#0b1630]">Copy + Staging Draft</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">I rewrite your hero hook and ship a live staging URL on Vercel so you can test the layout early.</p>
+          </div>
+
+          <div class="studio-card rounded-2xl p-6">
+            <span class="inline-flex rounded-lg bg-blue-50 px-2.5 py-1 font-mono-code text-xs font-bold text-[#1d6ff2]">STEP 03 · DAY 2</span>
+            <h3 class="mt-4 text-lg font-bold text-[#0b1630]">3D Polish &amp; Mobile QA</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">Tune Three.js lighting/motion, wire up your waitlist form, refine mobile spacing, and incorporate feedback.</p>
+          </div>
+
+          <div class="studio-card rounded-2xl p-6">
+            <span class="inline-flex rounded-lg bg-emerald-50 px-2.5 py-1 font-mono-code text-xs font-bold text-emerald-700">STEP 04 · DAY 3</span>
+            <h3 class="mt-4 text-lg font-bold text-[#0b1630]">Approval &amp; Handover</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">Settle the remaining 50%, then receive the clean GitHub repo / source ZIP and free production deployment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Pricing -->
+    <section id="pricing" class="mx-auto max-w-5xl px-6 py-24">
+      <div class="text-center">
+        <p class="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#1d6ff2]">Flat-Rate Pricing</p>
+        <h2 class="mt-2 text-3xl font-extrabold text-[#0b1630] sm:text-4xl">Simple Pricing. Ship This Week.</h2>
+      </div>
+
+      <div class="mt-12 grid gap-8 md:grid-cols-2">
+        <!-- Tier 1 -->
+        <div class="studio-card flex flex-col justify-between rounded-3xl border-2 border-[#1d6ff2]/40 p-8">
+          <div>
+            <span class="inline-block rounded-full bg-blue-50 px-3 py-1 font-mono-code text-[11px] font-semibold text-[#1d6ff2]">MOST POPULAR</span>
+            <h3 class="mt-3 text-2xl font-bold text-[#0b1630]">Launch-Ready Landing Page</h3>
+            <p class="mt-2 text-sm text-slate-600">Full custom landing page engineered for Product Hunt launches, AI demos, and waitlist growth.</p>
+            <div class="mt-6 flex items-baseline gap-2">
+              <span class="text-4xl font-extrabold text-[#0b1630]">$250</span>
+              <span class="text-sm text-slate-500">flat · 50% upfront</span>
+            </div>
+            <ul class="mt-7 space-y-3 text-sm text-slate-700">
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> Conversion-focused headline &amp; section copywriting</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> Interactive Three.js 3D hero or ambient motion</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> Clean HTML/Tailwind or Next.js source code</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> Waitlist / contact form connected to your inbox</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> Free deploy to Vercel or GitHub Pages + 2 revisions</li>
+            </ul>
+          </div>
+          <a href="#contact" class="mt-8 block rounded-xl bg-[#1d6ff2] py-3.5 text-center text-sm font-semibold text-white shadow-md shadow-blue-600/20 transition hover:bg-[#0b1630]">
+            Book Full Launch Page ($250) →
+          </a>
+        </div>
+
+        <!-- Tier 2 -->
+        <div class="studio-card flex flex-col justify-between rounded-3xl p-8">
+          <div>
+            <span class="inline-block rounded-full bg-slate-100 px-3 py-1 font-mono-code text-[11px] font-semibold text-slate-600">24H QUICK FIX</span>
+            <h3 class="mt-3 text-2xl font-bold text-[#0b1630]">Hero + 3D Visual Upgrade</h3>
+            <p class="mt-2 text-sm text-slate-600">Already have a site, but the first screen feels flat or confusing? Let's rebuild the above-the-fold experience.</p>
+            <div class="mt-6 flex items-baseline gap-2">
+              <span class="text-4xl font-extrabold text-[#0b1630]">$120</span>
+              <span class="text-sm text-slate-500">flat · 24h delivery</span>
+            </div>
+            <ul class="mt-7 space-y-3 text-sm text-slate-700">
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> Hero headline, subhead &amp; CTA rewrite</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> Custom Light or Dark Three.js hero centerpiece</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> Drop-in responsive code ready to merge</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#1d6ff2]">✓</span> 1 fast polish round included</li>
+            </ul>
+          </div>
+          <a href="#contact" class="mt-8 block rounded-xl border border-slate-300 bg-white py-3.5 text-center text-sm font-semibold text-[#0b1630] transition hover:bg-slate-50">
+            Request Hero Upgrade ($120)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="mx-auto max-w-3xl px-6 pb-24">
+      <h2 class="mb-8 text-center text-2xl font-extrabold text-[#0b1630] sm:text-3xl">Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        <details class="studio-card rounded-2xl p-5" open>
+          <summary class="flex cursor-pointer items-center justify-between font-semibold text-[#0b1630]">
+            How do milestones &amp; payments work?
+            <span class="text-[#1d6ff2]">+</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            50% deposit to reserve your build window and start immediately, and the remaining 50% once you approve the live staging preview right before code &amp; repository handover.
+          </p>
+        </details>
+
+        <details class="studio-card rounded-2xl p-5">
+          <summary class="flex cursor-pointer items-center justify-between font-semibold text-[#0b1630]">
+            Will Three.js animations slow down my site on mobile?
+            <span class="text-[#1d6ff2]">+</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            No. Every Three.js scene is capped at a safe pixel ratio, uses lightweight geometry and procedural lighting (no heavy multi-megabyte textures), and degrades gracefully if WebGL is unavailable.
+          </p>
+        </details>
+
+        <details class="studio-card rounded-2xl p-5">
+          <summary class="flex cursor-pointer items-center justify-between font-semibold text-[#0b1630]">
+            Do I own 100% of the source code?
+            <span class="text-[#1d6ff2]">+</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            Yes. You receive clean, well-structured HTML/Tailwind or Next.js files that host for $0/month on Vercel or GitHub Pages.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Interactive 3D CTA & Contact Section -->
+    <section id="contact" class="border-t border-slate-200/80 bg-white/85 py-24 backdrop-blur-sm">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="grid items-center gap-10 lg:grid-cols-12">
+          <!-- Left Interactive 3D CTA Showcase + Direct Info -->
+          <div class="lg:col-span-5">
+            <div class="stage-3d-frame relative flex h-[280px] w-full items-center justify-center overflow-hidden rounded-3xl">
+              <canvas id="cta-3d-canvas" class="h-full w-full"></canvas>
+              <span class="pointer-events-none absolute bottom-3 left-4 rounded-full border border-slate-200 bg-white/85 px-3 py-1 font-mono-code text-[11px] text-slate-600">
+                Interactive 3D Crystal Showcase
+              </span>
+            </div>
+
+            <div class="mt-6 space-y-3">
+              <h2 class="text-2xl font-extrabold text-[#0b1630]">Let's Ship Your Page in 48 Hours</h2>
+              <p class="text-sm leading-relaxed text-slate-600">
+                Prefer direct email or DM? Reach out anytime — I reply async within 12 hours.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-2.5 pt-2">
+                <button id="copy-email-btn" type="button" class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-[#0b1630] shadow-sm transition hover:border-blue-400">
+                  <span id="copy-email-label">Copy: mcbuilds.dev@gmail.com</span>
+                </button>
+                <a href="mailto:mcbuilds.dev@gmail.com" class="rounded-xl bg-[#0b1630] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#1d6ff2]">
+                  Email Me
+                </a>
+              </div>
+
+              <div class="flex items-center gap-4 pt-2 text-xs font-semibold text-slate-600">
+                <a href="https://x.com/mcbuildsdev" target="_blank" rel="noopener noreferrer" class="hover:text-[#1d6ff2]">X: @mcbuildsdev ↗</a>
+                <a href="https://www.instagram.com/mcbuildsdev/" target="_blank" rel="noopener noreferrer" class="hover:text-[#1d6ff2]">IG: @mcbuildsdev ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Project Brief Form -->
+          <div class="lg:col-span-7">
+            <div class="studio-card rounded-3xl p-8 md:p-10">
+              <h3 class="text-xl font-bold text-[#0b1630]">Send a Quick Project Brief</h3>
+              <p class="mt-1 text-sm text-slate-500">Tell me what you're building and your target launch date.</p>
+
+              <!-- Replace YOUR_FORM_ID with your free Formspree endpoint -->
+              <form id="inquiry-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="mt-6 space-y-4">
+                <div class="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="name" class="mb-1.5 block text-xs font-semibold text-slate-700">Your Name</label>
+                    <input id="name" name="name" type="text" required placeholder="Alex Rivera" class="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm text-[#0b1630] placeholder-slate-400 focus:border-[#1d6ff2] focus:bg-white focus:outline-none" />
+                  </div>
+                  <div>
+                    <label for="email" class="mb-1.5 block text-xs font-semibold text-slate-700">Email or X Handle</label>
+                    <input id="email" name="email" type="text" required placeholder="alex@startup.io or @alexbuilds" class="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm text-[#0b1630] placeholder-slate-400 focus:border-[#1d6ff2] focus:bg-white focus:outline-none" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="package" class="mb-1.5 block text-xs font-semibold text-slate-700">Package</label>
+                  <select id="package" name="package" class="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm text-[#0b1630] focus:border-[#1d6ff2] focus:bg-white focus:outline-none">
+                    <option value="Full Launch Page ($250)">Launch-Ready Landing Page ($250 · 48–72h)</option>
+                    <option value="Hero + 3D Upgrade ($120)">Hero + 3D Visual Upgrade ($120 · 24h)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="details" class="mb-1.5 block text-xs font-semibold text-slate-700">Product Link / Launch Notes</label>
+                  <textarea id="details" name="details" rows="4" required placeholder="Launching an AI workflow tool next week. Need a clean light-mode landing page with interactive 3D hero..." class="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm text-[#0b1630] placeholder-slate-400 focus:border-[#1d6ff2] focus:bg-white focus:outline-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full rounded-xl bg-[#1d6ff2] py-3.5 text-sm font-semibold text-white shadow-md shadow-blue-600/20 transition hover:bg-[#0b1630]">
+                  Send Project Brief →
+                </button>
+                <p id="form-status" class="text-xs"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t border-slate-200 bg-white py-8">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 text-xs text-slate-500 sm:flex-row">
+      <div class="flex items-center gap-2.5">
+        <img src="./assets/mcbuilds-tile-light-1024.png" alt="mcbuildsdev" class="h-5 w-5 rounded" />
+        <span>© 2026 <strong class="text-[#0b1630]">mcbuildsdev</strong> · Animated SaaS &amp; AI Landing Pages</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="mailto:mcbuilds.dev@gmail.com" class="hover:text-[#0b1630]">mcbuilds.dev@gmail.com</a>
+        <a href="https://x.com/mcbuildsdev" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b1630]">X</a>
+        <a href="https://www.instagram.com/mcbuildsdev/" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b1630]">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/ambient-scene.js"></script>
+  <script type="module" src="./js/hero-scene.js"></script>
+  <script type="module" src="./js/cta-scene.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

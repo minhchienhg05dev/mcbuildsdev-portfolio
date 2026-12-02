@@ -1,0 +1,76 @@
+/* Apple / Stripe / Vercel Light Mode Styling for mcbuildsdev */
+:root {
+  --bg-page: #fafbfd;
+  --navy-ink: #0b1630;
+  --electric-blue: #1d6ff2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--navy-ink);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Fixed subtle Three.js canvas behind the page */
+#ambient-3d-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Subtle architectural grid */
+.bg-light-grid {
+  background-image: linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Elevated frosted light cards */
+.studio-card {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 20px 45px -20px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.03);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.studio-card:hover {
+  border-color: rgba(29, 111, 242, 0.35);
+  box-shadow: 0 28px 60px -20px rgba(29, 111, 242, 0.14), 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+/* Interactive 3D tilt container */
+.tilt-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Hero & CTA 3D Stage */
+.stage-3d-frame {
+  background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.92) 0%, rgba(219, 234, 254, 0.68) 58%, rgba(226, 232, 240, 0.78) 100%);
+  border: 1px solid rgba(29, 111, 242, 0.14);
+  box-shadow: 0 32px 70px -24px rgba(29, 111, 242, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.text-gradient-blue {
+  background: linear-gradient(135deg, #0b1630 0%, #1d6ff2 58%, #0284c7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
